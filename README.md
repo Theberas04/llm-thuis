@@ -205,6 +205,12 @@ De bureaubladapp wordt bij elke uitgave op een echte Windows-machine gebouwd en
 daar ook door zijn eigen zelftest gekeurd: het ingepakte programma opent het venster,
 toetst de kern en kijkt of de uitgavenlijst te vinden is.
 
+## Gerelateerde projecten
+
+Bekeken als inspiratie voor de bediening en de modelkeuze; er is geen code uit dat project overgenomen.
+
+- [open-webui/open-webui](https://github.com/open-webui/open-webui) — de bekendste zelf-gehoste chat-interface op Ollama en OpenAI-compatibele API's; goed voorbeeld van modellen, gesprekken en rollen in één scherm.
+
 ## Licentie
 
 Alle rechten voorbehouden. Gebruik van de gateway LiteLLM valt onder hun eigen
