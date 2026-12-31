@@ -205,9 +205,11 @@ De bureaubladapp wordt bij elke uitgave op een echte Windows-machine gebouwd en
 daar ook door zijn eigen zelftest gekeurd: het ingepakte programma opent het venster,
 toetst de kern en kijkt of de uitgavenlijst te vinden is.
 
-## Gerelateerde projecten
+## Herkomst van onderdelen
 
-Bekeken als inspiratie voor de bediening en de modelkeuze; er is geen code uit dat project overgenomen.
+Dit is eigen werk van Werdens Media; er is geen code, tekst of asset uit andere projecten overgenomen. Genoemd ter vergelijking (niet overgenomen): open-webui/open-webui.
+
+Onderstaande projecten zijn alleen ter vergelijking bekeken en zijn geen overgenomen werk:
 
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — de bekendste zelf-gehoste chat-interface op Ollama en OpenAI-compatibele API's; goed voorbeeld van modellen, gesprekken en rollen in één scherm.
 
